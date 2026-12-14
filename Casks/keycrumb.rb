@@ -1,6 +1,6 @@
 cask "keycrumb" do
-  version "0.3.1"
-  sha256 "6ce997096ee93588879cc82edf34bd04673568a2fd025668f61efbcc0385c4de"
+  version "0.4.0"
+  sha256 "ca88a84293a731774ed20912f63ea61044cf5b86d73ecdc468100a8dd012fea5"
 
   url "https://downloads.keycrumb.com/v#{version}/KeyCrumb-#{version}.dmg"
   name "KeyCrumb"
